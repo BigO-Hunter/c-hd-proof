@@ -1,5 +1,12 @@
 > **BigO-Hunter fork notice.** The org's copy of [spicylemonade/c-hd-proof](https://github.com/spicylemonade/c-hd-proof) — the C-HD directed-SSSP comparator snapshot our SSSP submissions stage (dependency pin `bigospeedrun/c-hd-proof@98c53acc`); the org's t3-cap-param extension stays local to this fork — upstreaming evaluated 2026-11-08, not warranted (frozen artifact). Upstream's README below is unchanged; upstream carries no license file.
 
+## Org fork status (BigO-Hunter)
+
+- **main** = upstream snapshot + org docs commits (frozen build-33: 292 files, byte-for-byte + `FROZEN_SOURCES.sha256`; verification records in `verification/`, reproduction via `REPRODUCE.md`).
+- **t3-cap-param** (local extension, active): M3 `chd_gateC87` — the wider 7/8 window also yields CostModel's Gate C (`chdTarget_F87_imp_gateC`, `F87_dominates`); axiom-clean, whole tree green (2549 jobs).
+- **Pin relationship:** the org's SSSP rows (`sssp-chd-row`, `sssp-nlogn`) stage from the board's copy `bigospeedrun/c-hd-proof@98c53acc`; this fork's parent is the original `spicylemonade/c-hd-proof`. Two upstreams — the fork notice above documents the pin.
+- **License posture:** upstream carries no license file; the org does not unilaterally stamp one on the frozen upstream tree. See `NOTICE.md`. Upstreaming evaluated 2026-11-08: not warranted (frozen artifact).
+
 # C-HD proof package
 
 Snapshot downloaded 2026-09-20T23:58:20.001505+00:00. The remote research agents were left running. This folder is a fixed snapshot; later work is not automatically added.
